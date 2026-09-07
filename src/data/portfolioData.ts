@@ -42,7 +42,7 @@ export interface Project {
   metrics: ProjectMetric[];
   overview: string;
   tags: string[];
-  links: { live?: string; github?: string };
+  links: { live?: string; github?: string; video?: string; codeUnavailable?: boolean };
   accent: string;
 }
 
@@ -62,8 +62,8 @@ export const profile: Profile = {
   bioHighlights: ["Embedded systems", "Full-stack software", "Computer vision"],
   bio: "I am fascinated by the crossroads of hardware and software, and specifically how the world progresses through groundbreaking high-tech solutions.",
   social: {
-    github: "https://github.com/keyonkaboly",
-    linkedin: "https://www.linkedin.com/keyonkaboly",
+    github: "https://www.github.com/keyonkaboly",
+    linkedin: "https://www.linkedin.com/in/keyonkaboly/",
     email: "mailto:keyonkaboly@gmail.com",
     resume: "/keyon-kaboly-resume.pdf",
   },
@@ -139,7 +139,7 @@ export const projects: Project[] = [
     ],
     overview: "This research work focuses on implementing and evaluating digital signal-processing concepts on FPGA hardware, connecting algorithmic ideas with low-level digital design.",
     tags: ["FPGA", "Verilog", "DSP", "Digital logic"],
-    links: { live: "https://github.com/" },
+    links: { codeUnavailable: true },
     accent: "blue",
   },
   {
@@ -169,7 +169,7 @@ export const projects: Project[] = [
     ],
     overview: "This embedded sensing project combines environmental inputs and Arduino-based control to support earlier wildfire monitoring and detection.",
     tags: ["Arduino", "C/C++", "Sensors", "Embedded systems"],
-    links: { github: "https://github.com/keyonkaboly" },
+    links: { video: "https://www.youtube.com" },
     accent: "coral",
   },
 ];
