@@ -154,7 +154,7 @@ export const projects: Project[] = [
     ],
     overview: "This web application presents Spotify listening data as an approachable set of statistics, making it easier to spot patterns across artists, songs, and listening habits.",
     tags: ["Spotify API", "JavaScript", "Data visualization", "Web app"],
-    links: { github: "https://github.com/keyonkaboly" },
+    links: { codeUnavailable: true },
     accent: "lime",
   },
   {
@@ -169,7 +169,7 @@ export const projects: Project[] = [
     ],
     overview: "This embedded sensing project combines environmental inputs and Arduino-based control to support earlier wildfire monitoring and detection.",
     tags: ["Arduino", "C/C++", "Sensors", "Embedded systems"],
-    links: { video: "https://www.youtube.com" },
+    links: { video: "https://www.youtube.com/watch?v=UbENMBEv9Ig" },
     accent: "coral",
   },
 ];
