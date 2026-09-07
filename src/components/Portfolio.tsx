@@ -69,7 +69,7 @@ function ProjectCard({ project, index, onSelect, prefersReducedMotion }: { proje
       <h3>{project.title}</h3>
       <p>{project.summary}</p>
       <div className="project-metrics">{project.metrics.map((metric) => <div key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></div>)}</div>
-      <div className="project-bottom"><div className="tag-list">{project.tags.slice(0, 3).map((tag) => <Tag key={tag}>{tag}</Tag>)}</div><button className="text-link" onClick={onSelect}>View case study <ArrowUpRight size={15} /></button></div>
+      <div className="project-bottom"><div className="tag-list">{project.tags.slice(0, 3).map((tag) => <Tag key={tag}>{tag}</Tag>)}</div><button className="text-link" onClick={onSelect}>View details <ArrowUpRight size={15} /></button></div>
     </motion.article>
   );
 }
