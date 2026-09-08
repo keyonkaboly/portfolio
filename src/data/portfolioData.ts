@@ -108,7 +108,7 @@ export const projects: Project[] = [
       { label: "Platform", value: "Vercel" },
     ],
     overview: "Gat Scan is a targeted price-comparison tool that aggregates real-time listings from platforms like eBay and luxury retailers to help buyers find the best deals on Maison Margiela Replica GAT sneakers by size and condition.",
-    tags: ["AI", "Vercel", "Software"],
+    tags: ["AI", "Vercel", "TypeScript"],
     links: { github: "https://gatscan.vercel.app" },
     accent: "lime",
     },
