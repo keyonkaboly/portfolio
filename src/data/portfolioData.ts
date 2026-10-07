@@ -56,9 +56,9 @@ export const profile: Profile = {
   initials: "KK",
   title: "Computer engineering student & product builder",
   school: "University of British Columbia",
-  degree: "BASc. Computer Engineering, expected 2027",
+  degree: "BASc. Computer Engineering, expected 2028",
   location: "Vancouver, BC, Canada / open to relocate",
-  availability: "Available for Summer 2026 roles",
+  availability: "Available for Summer 2027 roles",
   bioHighlights: ["Embedded systems", "Full-stack software", "Computer vision"],
   bio: "I am fascinated by the crossroads of hardware and software, and specifically how the world progresses through groundbreaking high-tech solutions.",
   social: {
@@ -98,19 +98,19 @@ export const experience: Experience[] = [
 
 export const projects: Project[] = [
     {
-    id: "01",
-    title: "Gat Scan",
-    category: "App",
-    year: "2026",
-    summary: "A niche price-comparison app built specifically for finding the cheapest possible Maison Margiela GAT sneaker in the condition and size you want. Searches across multiple online marketplaces and offers listing prices via these 3rd party websites, summarizing summarizes from cheapest to most expensive.",
-    metrics: [
-      { label: "FOCUS", value: "Accessibility" },
-      { label: "Platform", value: "Vercel" },
-    ],
-    overview: "Gat Scan is a targeted price-comparison tool that aggregates real-time listings from platforms like eBay and luxury retailers to help buyers find the best deals on Maison Margiela Replica GAT sneakers by size and condition.",
-    tags: ["AI", "Vercel", "TypeScript"],
-    links: { github: "https://gatscan.vercel.app" },
-    accent: "lime",
+      id: "01",
+      title: "Windowshop",
+      category: "Full-stack web app",
+      year: "2026",
+      summary: "A Canadian shopping site to browse and search 40+ curated clothing and shoe stores at once, built because Google Shopping kept getting prices and products wrong.",
+      metrics: [
+        { label: "Stores searched at once", value: "42" },
+        { label: "Search queries tested", value: "100M+" },
+      ],
+      overview: "I came up with Windowshop to find shoes at the best price without opening a dozen websites. It only searches a hand-picked list of stores that ship to Canada, so the fake products and wrong prices that plague broader sites don't show up. You can browse each store's newest arrivals, search by keyword, link or photo, and compare the same item across stores. A query reader built on a word bank was checked against over 100 million generated searches. I designed it and directed the build with Claude Code.",
+      tags: ["Next.js", "TypeScript", "Claude Code", "Vercel", "AI"],
+      links: { live: "https://windowshop.vercel.app" },
+      accent: "lime",
     },
     {
     id: "02",
